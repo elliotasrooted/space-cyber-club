@@ -36,7 +36,7 @@ export function Contacts() {
               <span className="relative flex h-14 w-14 items-center justify-center rounded-full bg-accent shadow-glowLg"><MapPin /></span>
             </div>
             <p className="relative font-display text-lg font-semibold">{club.address}</p>
-            <p className="relative mt-2 text-sm text-white/55">Метро «Басенова», 150 м</p>
+            <p className="relative mt-2 text-sm text-white/55">Автобусная остановка «Басенова», 150 м</p>
             <div className="relative mt-6 flex flex-wrap justify-center gap-3">
               <Button href={club.route}><Navigation size={16} />Построить маршрут</Button>
               <Button variant="ghost" href={club.gis}>Открыть в 2ГИС</Button>

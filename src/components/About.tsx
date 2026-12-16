@@ -1,11 +1,11 @@
-import { Gamepad2, ParkingCircle, Star, TrainFront, LucideIcon } from 'lucide-react'
+import { Gamepad2, ParkingCircle, Star, BusFront, LucideIcon } from 'lucide-react'
 import { club, zones } from '../data/club'
 import { Reveal, Section } from './ui'
 
 const stats: { icon: LucideIcon; v: string; t: string }[] = [
   { icon: Star, v: club.rating, t: `рейтинг, ${club.reviews} оценок` },
   { icon: Gamepad2, v: String(zones.length), t: 'игровые зоны' },
-  { icon: TrainFront, v: '150 м', t: 'до метро «Басенова»' },
+  { icon: BusFront, v: '150 м', t: 'до автобусная остановка «Басенова»' },
   { icon: ParkingCircle, v: '13', t: 'парковочных мест' },
 ]
 
@@ -21,7 +21,7 @@ export function About() {
         </Reveal>
         <Reveal delay={0.1}>
           <p className="text-lg leading-relaxed text-white/70">
-            {club.name} находится на улице Розыбакиева, 153а, в пяти минутах ходьбы от метро. Здесь три игровые зоны с разным уровнем оборудования, работа круглосуточная, а оплатить можно любым удобным способом.
+            {club.name} находится на улице Розыбакиева, 153а, в пяти минутах ходьбы от автобусная остановка. Здесь три игровые зоны с разным уровнем оборудования, работа круглосуточная, а оплатить можно любым удобным способом.
           </p>
           <div className="mt-8 grid grid-cols-2 gap-3">
             {stats.map(({ icon: I, v, t }) => (

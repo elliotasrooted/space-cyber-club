@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Clock, Star, TrainFront } from 'lucide-react'
+import { Clock, Star, BusFront } from 'lucide-react'
 import { club, zones } from '../data/club'
 import { Button } from './ui'
 import { useDemo } from './Toast'
@@ -47,7 +47,7 @@ export function Hero() {
             <img src={zones[2].photo} alt="Игровой зал Space Cyber Game Club" className="aspect-[3/4] w-full object-cover" />
             <div className="absolute inset-x-0 bottom-0 flex flex-col gap-2 bg-gradient-to-t from-ink/90 to-transparent p-4 pt-16 text-xs">
               <span className="inline-flex w-fit items-center gap-2 rounded-full border border-white/15 bg-ink/60 px-3 py-1.5 backdrop-blur"><Clock size={14} className="text-accent-soft" />{club.hours}</span>
-              <span className="inline-flex w-fit items-center gap-2 rounded-full border border-white/15 bg-ink/60 px-3 py-1.5 backdrop-blur"><TrainFront size={14} className="text-accent-soft" />Метро «Басенова», 150 м</span>
+              <span className="inline-flex w-fit items-center gap-2 rounded-full border border-white/15 bg-ink/60 px-3 py-1.5 backdrop-blur"><BusFront size={14} className="text-accent-soft" />Автобусная остановка «Басенова», 150 м</span>
             </div>
           </motion.div>
         </motion.div>

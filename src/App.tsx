@@ -8,13 +8,16 @@ import { Pricing } from './components/Pricing'
 import { Gallery } from './components/Gallery'
 import { Contacts } from './components/Contacts'
 import { Footer } from './components/Footer'
+import { BranchProvider } from './components/BranchContext'
 
 export default function App() {
   return (
     <ToastProvider>
-      <Header />
-      <main><Hero /><About /><Zones /><Equipment /><Pricing /><Gallery /><Contacts /></main>
-      <Footer />
+      <BranchProvider>
+        <Header />
+        <main><Hero /><About /><Zones /><Equipment /><Pricing /><Gallery /><Contacts /></main>
+        <Footer />
+      </BranchProvider>
     </ToastProvider>
   )
 }
